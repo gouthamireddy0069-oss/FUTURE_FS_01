@@ -1,0 +1,40 @@
+body {
+    background-color: #f4f8ff;
+    font-family: Arial,sans-serif;
+    text-align: center;
+    margin-top:50px;
+    line-height:1.6;
+}
+
+h1 {
+    color: darkblue;
+}
+
+h2 {
+    color: green;
+}
+ul{
+    list-style-type:none;
+    padding:0;
+}
+p{
+    max-width:800px;
+    margin:auto;
+}
+nav{
+    margin-bottom:20px;
+}
+
+nav a{
+    text-decoration:none;
+    margin:10px;
+    font-weight:bold;
+}
+
+a{
+    text-decoration:none;
+}
+
+a:hover{
+    color:red;
+}
